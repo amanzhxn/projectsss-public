@@ -1,0 +1,458 @@
+/* Editor chrome only. These styles cannot affect the composed video. */
+.editor {
+  --assembly-dim: var(--t-dim, #aeb6c1);
+  --assembly-line: var(--t-line, #343a43);
+  --assembly-lime: var(--t-lime, #d5f28a);
+}
+.app .editor .shot-editor-work {
+  grid-template-areas:
+    "scenes monitor properties"
+    "assembly assembly assembly";
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.shot-editor-work .scene-list {
+  grid-area: scenes;
+}
+.shot-editor-work .preview-area {
+  grid-area: monitor;
+}
+.shot-editor-work .properties {
+  grid-area: properties;
+}
+.shot-editor-work .assembly {
+  grid-area: assembly;
+}
+.editor .preview-area {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  justify-items: center;
+  justify-content: stretch;
+  align-items: stretch;
+  min-height: 0;
+  background: radial-gradient(
+    ellipse at 50% 40%,
+    #21262a,
+    var(--t-bg, #101216) 80%
+  );
+}
+.editor .preview-label {
+  font: 600 10px/1.4 var(--t-mono, ui-monospace, monospace);
+  color: var(--assembly-dim);
+}
+.titan-monitor {
+  position: relative;
+  display: grid;
+  place-items: center;
+  container-type: size;
+  width: 100%;
+  min-height: 0;
+}
+.editor .titan-monitor .titan-player {
+  inline-size: min(100cqw, calc(100cqh * var(--video-ratio)), 1000px);
+  block-size: auto;
+  max-inline-size: 100%;
+  outline: 1px solid #ffffff1a;
+  box-shadow: 0 16px 44px #0007;
+  flex-shrink: 0;
+}
+.titan-monitor .safe-zone::after {
+  content: "";
+  position: absolute;
+  bottom: 14%;
+  width: 100%;
+  border-bottom: 1px dashed #ffffffa0;
+}
+.titan-monitor .safe-zone.safe-zone-short::before {
+  content: "";
+  position: absolute;
+  right: 9%;
+  height: 100%;
+  border-right: 1px dashed #ffffffa0;
+}
+.editor .playback .preview-guide {
+  display: inline-flex;
+  gap: 6px;
+  min-height: 32px;
+  padding-inline: 5px;
+}
+.preview-guide svg {
+  flex-shrink: 0;
+}
+.preview-guide input {
+  margin: 0;
+}
+.look-card {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 10px;
+  border: 1px solid var(--assembly-line);
+  border-radius: 8px;
+  margin: -12px 0 18px;
+  padding: 9px;
+  background: var(--t-bg, #101216);
+  box-shadow: inset 2px 0
+    color-mix(in srgb, var(--look-accent), transparent 25%);
+}
+.look-card > svg {
+  inline-size: 40px;
+  block-size: 60px;
+  align-self: start;
+}
+.look-card strong,
+.look-card span {
+  display: block;
+  font-size: 11px;
+  line-height: 1.4;
+}
+.look-card span,
+.look-card p {
+  color: var(--assembly-dim);
+}
+.look-card p {
+  font-size: 10px;
+  line-height: 1.5;
+  margin: 5px 0 0;
+  overflow-wrap: anywhere;
+}
+.assembly {
+  flex: none;
+  background: var(--t-bg, #101216);
+  border-top: 1px solid var(--assembly-line);
+  padding: 8px clamp(9px, 1.4vw, 22px) 9px;
+  color: var(--assembly-dim);
+  font-size: 11px;
+  line-height: 1.3;
+  min-width: 0;
+}
+.assembly-tools {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding-bottom: 5px;
+  flex-wrap: wrap;
+}
+.assembly-tools .icon {
+  min-width: 29px;
+  width: 29px;
+  height: 29px;
+  min-height: 29px;
+  padding: 0;
+}
+.assembly-tools .secondary {
+  min-height: 29px;
+  padding: 3px 8px;
+  font-size: 11px;
+}
+.assembly-clock {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font: 600 11px/1 var(--t-mono, ui-monospace, monospace);
+  margin-inline-start: auto;
+}
+.assembly-clock time {
+  color: var(--t-ink, #edf1f3);
+  white-space: nowrap;
+}
+.assembly-clock span {
+  color: var(--assembly-dim);
+  font-weight: 400;
+}
+.assembly-zoom {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+}
+.assembly-zoom select {
+  background: var(--t-panel, #171a1e);
+  color: var(--t-ink, #edf1f3);
+  border: 1px solid var(--assembly-line);
+  border-radius: 6px;
+  min-height: 28px;
+  padding-inline: 4px;
+  font-size: 11px;
+}
+.assembly-scroll {
+  direction: ltr;
+  overflow-x: auto;
+  overflow-y: hidden;
+  width: 100%;
+  scrollbar-width: thin;
+  padding-block-end: 3px;
+}
+.assembly-grid {
+  --track-label: 75px;
+  display: grid;
+  grid-template-columns: var(--track-label) minmax(0, 1fr);
+  grid-auto-rows: minmax(24px, auto);
+  column-gap: 8px;
+  row-gap: 3px;
+  inline-size: calc(100% * var(--zoom));
+  position: relative;
+  align-items: center;
+  isolation: isolate;
+}
+.assembly-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: sticky;
+  z-index: 4;
+  left: 0;
+  background: var(--t-bg, #101216);
+  font-size: 10px;
+  min-height: 100%;
+}
+.assembly-label svg {
+  flex: none;
+  inline-size: 14px;
+  block-size: 14px;
+}
+.assembly-time-label {
+  font-family: var(--t-mono, ui-monospace, monospace);
+  text-transform: uppercase;
+}
+.assembly-ruler {
+  block-size: 27px;
+  position: relative;
+  border-bottom: 1px solid var(--assembly-line);
+  overflow: clip;
+}
+.assembly-tick {
+  position: absolute;
+  inset-block-end: 0;
+  border-inline-start: 1px solid var(--assembly-line);
+  color: var(--assembly-dim);
+  font: 500 10px/1.2 var(--t-mono, ui-monospace, monospace);
+  padding: 0 0 5px 4px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.assembly-ruler .assembly-scrub {
+  appearance: none;
+  position: absolute;
+  inset: 0 auto 0 0;
+  margin: 0;
+  padding: 0;
+  width: var(--slider-span);
+  opacity: 1;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  cursor: ew-resize;
+  outline-offset: -2px;
+}
+.assembly-ruler .assembly-scrub::-webkit-slider-runnable-track {
+  background: transparent;
+  box-shadow: none;
+  border: none;
+}
+.assembly-ruler .assembly-scrub::-webkit-slider-thumb {
+  appearance: none;
+  inline-size: 1px;
+  block-size: 24px;
+  opacity: 0;
+}
+.assembly-ruler .assembly-scrub::-moz-range-thumb {
+  inline-size: 1px;
+  block-size: 24px;
+  opacity: 0;
+}
+.assembly-lane {
+  min-inline-size: 0;
+  block-size: 26px;
+  position: relative;
+  background: var(--t-panel, #171a1e);
+  border-radius: 4px;
+}
+.assembly-lane[data-lane="video"] {
+  block-size: 35px;
+}
+.assembly-lane .assembly-clip,
+.caption-lane i {
+  position: absolute;
+  inset-block: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-content: center stretch;
+  min-width: 0;
+  border-radius: 5px;
+  border: 1px solid #ffffff2a;
+  overflow: hidden;
+  padding: 0;
+  color: #fff;
+  text-align: start;
+}
+.assembly-clip::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 2px var(--assembly-lime);
+}
+.assembly-clip[aria-current]::after,
+.assembly-clip:focus-visible::after {
+  opacity: 1;
+}
+.assembly-clip span {
+  position: relative;
+  z-index: 1;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.25;
+  max-inline-size: 100%;
+  margin-inline: 4px;
+  padding: 2px 4px;
+  color: #fff;
+  background: #141619e8;
+  border-radius: 3px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.assembly-lane .video-clip {
+  background: linear-gradient(0deg, #0004, transparent), var(--clip-bg);
+  border-block-end-color: var(--clip-accent);
+}
+.video-clip img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.72);
+}
+.assembly-lane .title-clip {
+  background: #383347;
+}
+.assembly-lane .title-clip[data-empty] {
+  background: transparent;
+  border-style: dashed;
+}
+.assembly-lane .music-clip {
+  background: #294538;
+}
+.assembly-lane .music-clip::before {
+  content: "";
+  position: absolute;
+  inset: 6px 3px;
+  background: repeating-linear-gradient(
+    to right,
+    #93d4aa6b 0 1px,
+    transparent 1px 4px
+  );
+  /* A track pattern, not an inferred waveform. */
+  mask-image: linear-gradient(
+    0deg,
+    transparent,
+    #fff 40%,
+    #fff 60%,
+    transparent
+  );
+}
+.assembly-no-audio {
+  height: 100%;
+  font-size: 10px;
+  padding-inline: 5px;
+  color: var(--assembly-dim);
+}
+.caption-lane i {
+  background: #266269;
+  border-color: #74cfca75;
+  inset-block: 4px;
+}
+.caption-lane[data-hidden] i {
+  opacity: 0.42;
+  background: transparent;
+  border-style: dashed;
+}
+.assembly-guide-column {
+  position: absolute;
+  inset: 0 0 0 calc(var(--track-label) + 8px);
+  pointer-events: none;
+  z-index: 3;
+}
+.assembly-guide {
+  position: absolute;
+  inset-block: 12px 0;
+  inset-inline-start: var(--cursor-x);
+  width: 1px;
+  background: var(--assembly-lime);
+}
+.assembly-guide::before {
+  content: "";
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  left: -3px;
+  top: -3px;
+  background: var(--assembly-lime);
+  clip-path: polygon(0 0, 100% 0, 100% 55%, 50% 100%, 0 55%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .assembly-clip::after {
+    transition: opacity 0.12s ease-out;
+  }
+}
+@media (max-width: 760px) {
+  .app .editor .shot-editor-work {
+    grid-template-areas: "monitor properties" "assembly assembly";
+  }
+  .editor .preview-label {
+    font-size: 8px;
+    letter-spacing: 0.01em;
+  }
+  .editor .playback .preview-guide > span {
+    display: none;
+  }
+  .assembly-grid {
+    --track-label: 43px;
+  }
+  .assembly-label svg,
+  .assembly-zoom > span,
+  .assembly-split > span {
+    display: none;
+  }
+  .assembly-tools {
+    column-gap: 3px;
+  }
+  .assembly-clock span {
+    display: none;
+  }
+  .look-card {
+    gap: 6px;
+    grid-template-columns: 31px minmax(0, 1fr);
+    padding: 7px;
+  }
+  .look-card > svg {
+    inline-size: 31px;
+    block-size: 46px;
+  }
+}
+
+@media (max-width: 610px) {
+  /* Preview and timeline stay together on a phone; inspector can scroll
+     below them instead of stretching the preview column into dead space. */
+  .app .editor .shot-editor-work {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "monitor" "assembly" "properties";
+    grid-template-rows: clamp(216px, 36dvh, 330px) auto auto;
+    min-height: 0;
+  }
+  .editor .shot-editor-work .properties {
+    overflow: visible;
+    border-left: none;
+    border-top: 1px solid var(--assembly-line);
+    padding: 14px;
+  }
+  .editor .shot-editor-work .preview-area {
+    padding: 10px;
+  }
+  .editor .look-card {
+    grid-template-columns: 36px minmax(0, 1fr);
+    align-items: center;
+  }
+}

@@ -1,0 +1,264 @@
+/* Reference analysis uses the same subtle surfaces as the director tools.
+   The options scroll separately, so a long draft never hides Send. */
+.studio .reference-composing {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.reference-composing .compose-options {
+  min-height: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #46594c transparent;
+  padding: 2px 1px;
+}
+.reference-composing .studio-tools-bar {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  padding-block: 3px;
+  background: #171f1ce8;
+}
+.reference-composing > .compose-box,
+.reference-composing > .composer-context {
+  flex: none;
+}
+.studio .reference-composing textarea {
+  max-height: min(142px, 22dvh);
+}
+.studio .reference-toggle {
+  white-space: nowrap;
+}
+.reference-controls {
+  margin: 3px 3px 7px;
+  padding: 9px 10px;
+  background: #18211e;
+  border: 1px solid #465e47;
+  border-radius: var(--t-radius);
+  font-size: 12px;
+}
+.reference-controls header,
+.reference-controls header > span {
+  display: flex;
+  align-items: center;
+  align-content: start;
+  gap: 6px;
+}
+.reference-controls header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.reference-controls header > span > svg,
+.reference-privacy svg {
+  color: var(--t-lime);
+  flex: none;
+}
+.reference-controls header small,
+.reference-controls p {
+  color: var(--t-dim);
+}
+.reference-controls p {
+  margin: 4px 0 0;
+  line-height: 1.45;
+}
+.reference-import {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 136px);
+  align-items: stretch;
+  gap: 6px;
+  margin: 6px 0;
+}
+.reference-import button,
+.reference-import select {
+  min-height: 36px;
+  border-radius: 6px;
+}
+.reference-import button {
+  padding: 6px 9px;
+}
+.reference-import select {
+  color: var(--t-ink);
+  background: #13191c;
+  border: 1px solid var(--t-line);
+  max-width: 100%;
+  min-width: 0;
+  width: 100%;
+  text-overflow: ellipsis;
+  padding: 4px 7px;
+}
+.reference-controls .reference-privacy,
+.reference-controls .reference-requirement {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 11.5px;
+}
+.reference-privacy svg,
+.reference-requirement svg {
+  margin-top: 2px;
+  flex: none;
+}
+.reference-controls .reference-requirement {
+  color: #e0eca7;
+  margin-top: 7px;
+}
+.reference-sharing {
+  margin-top: 5px;
+}
+.reference-sharing summary {
+  color: var(--t-lime);
+  cursor: pointer;
+  padding-block: 5px;
+  line-height: 1.4;
+}
+.reference-consent {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 7px 0 0;
+  padding: 4px 0;
+  line-height: 1.45;
+  color: var(--t-dim);
+  cursor: pointer;
+}
+.reference-consent input {
+  accent-color: var(--t-lime);
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  flex: none;
+}
+.reference-consent:has(input:checked) {
+  color: var(--t-lime);
+}
+.reference-message-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 3px;
+  color: var(--t-lime);
+  font-size: 11px;
+}
+.reference-result {
+  margin: 10px 0;
+  padding: 9px 10px;
+  color: var(--t-dim);
+  border: 1px solid #40564a;
+  background: #17201e;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.reference-result summary,
+.reference-rubric summary {
+  cursor: pointer;
+  color: var(--t-lime);
+}
+.reference-result > summary > span,
+.reference-measurement summary span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 670;
+}
+.reference-result summary svg {
+  vertical-align: text-bottom;
+}
+.reference-result summary small {
+  color: var(--t-dim);
+  margin-inline-start: 7px;
+  font-size: 10.5px;
+}
+.reference-result > p {
+  margin: 6px 0 0;
+}
+.reference-result h4 {
+  margin: 9px 0 4px;
+  color: var(--t-ink);
+  font-size: 12px;
+}
+.reference-measurement {
+  padding: 6px;
+  margin-bottom: 4px;
+  border: 1px solid #35463e;
+  border-radius: 6px;
+  background: #141a19;
+}
+.reference-measurement summary {
+  color: var(--t-ink);
+}
+.reference-measurement dl {
+  display: grid;
+  gap: 4px;
+  margin: 5px 0 0;
+}
+.reference-cues {
+  display: grid;
+  grid-template-columns: minmax(91px, 0.9fr) minmax(0, 1.4fr);
+  gap: 4px;
+}
+.reference-cues dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #d4dfce;
+  font-variant-numeric: tabular-nums;
+}
+.reference-result .reference-operations,
+.reference-rubric ul {
+  margin: 4px 0;
+  padding: 0;
+  list-style: none;
+}
+.reference-result .reference-operations li,
+.reference-rubric li {
+  padding-block: 4px;
+  border-block-end: 1px solid #35463e;
+}
+.reference-result .reference-operations span {
+  display: block;
+  color: var(--t-dim);
+  font-size: 10.5px;
+}
+.reference-rubric {
+  margin-top: 6px;
+}
+.studio:has(.reference-controls) .studio-feature {
+  padding-block: 12px;
+}
+.studio:has(.reference-controls) .film-mark {
+  width: 104px;
+  justify-self: end;
+}
+.studio:has(.reference-controls) .studio-empty h2 {
+  font-size: clamp(27px, 3.4vw, 44px);
+}
+@media (max-width: 760px) {
+  .studio .studio-tools-bar .reference-toggle {
+    gap: 4px;
+    padding-inline: 5px;
+    min-height: 39px;
+  }
+  .studio .studio-tools-bar .tools-toggle,
+  .studio .studio-tools-bar .reference-toggle {
+    font-size: 11px;
+  }
+  .reference-controls {
+    padding: 7px;
+  }
+  .studio:has(.reference-controls) .studio-empty .studio-prompts {
+    display: none;
+  }
+  .reference-import button,
+  .reference-import select {
+    min-height: 39px;
+  }
+}
+@media (max-width: 365px) {
+  .studio .studio-tools-bar {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .studio .studio-tools-bar .tool-summary {
+    flex-basis: 100%;
+    min-height: 14px;
+  }
+}

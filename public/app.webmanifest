@@ -1,0 +1,16 @@
+{
+  "name": "Титан",
+  "short_name": "Титан",
+  "description": "Студия вертикального видео",
+  "lang": "ru",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101113",
+  "theme_color": "#101113",
+  "icons": [
+    {"src": "/titan-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/titan-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

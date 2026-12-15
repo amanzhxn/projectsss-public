@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@skillninja/shortmovie-telop-model-p0": "1.0.0",
+    "@skillninja/shortmovie-telop-model-p1": "1.0.0",
+    "@skillninja/shortmovie-telop-model-p2": "1.0.0",
+    "@skillninja/shortmovie-telop-model-p3": "1.0.0"
+  }
+}

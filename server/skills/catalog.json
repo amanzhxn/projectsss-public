@@ -1,0 +1,168 @@
+[
+  {
+    "id": "sticker",
+    "name": "Техно · Стикеры",
+    "description": "Тёмное окно, жёлтые наклейки, мятные дорожки и короткий вопрос в начале.",
+    "references": [
+      "motion",
+      "captions",
+      "shorts"
+    ]
+  },
+  {
+    "id": "pulse",
+    "name": "Лайм · Карточки",
+    "description": "Счётчик глав, веер карточек, пульс и кислотный акцент на последнем слове.",
+    "references": [
+      "motion",
+      "music",
+      "speech"
+    ]
+  },
+  {
+    "id": "screencast",
+    "name": "Скринкаст · По шагам",
+    "description": "Запись экрана сверху, снизу отдельная консоль с вводом команды и шкалой этапов.",
+    "references": [
+      "clips",
+      "checks",
+      "captions"
+    ]
+  },
+  {
+    "id": "poster",
+    "name": "Плакат · Бумага",
+    "description": "Кремовая бумага, крупный узкий заголовок и последовательная сборка блоков.",
+    "references": [
+      "motion",
+      "palette",
+      "shorts"
+    ]
+  },
+  {
+    "id": "diagram",
+    "name": "Каталог · Схемы",
+    "description": "Окно на светлом фоне, мятные слои, кривые Безье, волны и демонстрации инструментов.",
+    "references": [
+      "clips",
+      "speech",
+      "motion"
+    ]
+  },
+  {
+    "id": "hook",
+    "name": "Сильный старт",
+    "description": "Первая фраза, визуальное обещание и ответ за две секунды.",
+    "references": [
+      "shorts",
+      "checks"
+    ]
+  },
+  {
+    "id": "story",
+    "name": "Мини-история",
+    "description": "Разложи сюжет на действия, препятствие, поворот и финал.",
+    "references": [
+      "clips",
+      "checks"
+    ]
+  },
+  {
+    "id": "beat",
+    "name": "Монтаж в ритм",
+    "description": "Посчитай склейки по BPM, сильным долям и паузам в речи.",
+    "references": [
+      "music",
+      "speech",
+      "checks"
+    ]
+  },
+  {
+    "id": "product",
+    "name": "Презентация продукта",
+    "description": "Покажи действие, проверяемый результат и следующий шаг.",
+    "references": [
+      "shorts",
+      "motion",
+      "checks"
+    ]
+  },
+  {
+    "id": "captions",
+    "name": "Короткие титры",
+    "description": "Сократи заголовки и разведи их с субтитрами по смыслу.",
+    "references": [
+      "captions",
+      "shorts",
+      "speech"
+    ]
+  },
+  {
+    "id": "palette",
+    "name": "Палитра ролика",
+    "description": "Выбери фон, акцент и цветовую последовательность сцен.",
+    "references": [
+      "palette",
+      "checks"
+    ]
+  },
+  {
+    "id": "remotion",
+    "name": "Remotion · моушн-дизайн",
+    "description": "Собери покадровый план с анимацией надписей и переходами.",
+    "references": [
+      "motion",
+      "palette",
+      "checks"
+    ]
+  },
+  {
+    "id": "hyperframes",
+    "name": "HyperFrames · Режиссура",
+    "description": "Агент сам собирает анимированные схемы, сравнения и хронологию для важных сцен.",
+    "references": [
+      "contract",
+      "motion"
+    ]
+  },
+  {
+    "id": "whisper",
+    "name": "Whisper · редактура речи",
+    "description": "Проверь расшифровку, паузы, таймкоды и спорные слова.",
+    "references": [
+      "speech",
+      "captions",
+      "clips"
+    ]
+  },
+  {
+    "id": "clips",
+    "name": "Интервью → клипы",
+    "description": "Отбери законченные цитаты, оцени самостоятельность и предложи точки склеек.",
+    "references": [
+      "clips",
+      "speech",
+      "shorts"
+    ]
+  },
+  {
+    "id": "shorts",
+    "name": "Reels и Shorts",
+    "description": "Собери короткий ролик с доказательством, читаемыми акцентами и петлёй.",
+    "references": [
+      "shorts",
+      "checks",
+      "motion"
+    ]
+  },
+  {
+    "id": "vlog",
+    "name": "Влог · чистовой монтаж",
+    "description": "Собери маршрут события без обрывов речи и потери контекста.",
+    "references": [
+      "speech",
+      "checks",
+      "clips"
+    ]
+  }
+]

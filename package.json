@@ -1,0 +1,49 @@
+{
+  "name": "titan",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "node server/index.mjs",
+    "check": "node --test server/*.test.mjs",
+    "desktop:setup": "install-electron && npm run whisper:setup",
+    "predesktop": "node scripts/check-desktop.mjs",
+    "desktop": "npm run build && electron .",
+    "agents:check": "node scripts/check-cli.mjs",
+    "whisper:setup": "node scripts/setup-whisper.mjs",
+    "package:windows": "npm run build && node scripts/package-windows.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/captions": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/player": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "express": "5.3.0",
+    "gsap": "3.14.2",
+    "hyperframes": "0.10.39",
+    "lucide-react": "^0.468.0",
+    "multer": "2.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@anthropic-ai/claude-code": "2.1.346",
+    "@openai/codex": "0.177.3",
+    "@playwright/test": "latest",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "latest",
+    "electron": "45.6.1",
+    "typescript": "^5.9.0",
+    "vite": "8.4.2"
+  },
+  "main": "desktop/main.mjs"
+}
