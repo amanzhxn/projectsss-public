@@ -2,13 +2,25 @@
 
 Настольная студия вертикального видео с чатом, медиатекой и монтажом по сценам. Интерфейс работает на React. Electron открывает окно приложения и поднимает локальный сервер Express с SQLite. Remotion показывает и рендерит одну композицию, FFmpeg подготавливает медиа.
 
-## [Выпуск 0.3.0 для Windows 10 и 11 x64](https://github.com/amanzhxn/projectsss-public/releases/tag/v0.3.0)
+**[Публичный релиз](https://github.com/amanzhxn/projectsss-public/releases/tag/v0.3.1)**
 
-[Скачать EXE](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-0.3.0-win-x64-online-setup.exe) · [Проверить SHA-256](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/SHA256SUMS-Titan-0.3.0.txt) · [Запуск из папки](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-0.3.0-win-x64.zip)
+## [Скачать Титан Offline 0.3.1 для Windows 10 и 11 x64](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.1/Titan-0.3.1-win-x64-offline-setup.exe)
 
-При первой установке нужен интернет. Установщик автоматически загружает компоненты монтажа, локальную русскую озвучку Piper, Whisper, Codex CLI и Claude Code. Для работы с агентом подключите собственную учётную запись или ключ API. Сборка без цифровой подписи, установка на чистой Windows ещё не проверена.
+Один установщик EXE, 1.01 ГБ. [Контрольная сумма SHA-256](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.1/Titan-0.3.1-win-x64-offline-setup.exe.sha256) · [Страница файла на GitHub](https://github.com/amanzhxn/projectsss-public/blob/v0.3.1/Titan-0.3.1-win-x64-offline-setup.exe)
 
-В «Обзоре» выберите шаблон «Из одной строки» и нажмите «Свой сюжет с ИИ». Добавьте свои фотографии или видео и опишите, что показать. Обычные шаблоны и ручной монтаж доступны без подписки.
+1. Закройте предыдущую версию Титана и сохраните резервную копию проектов. Оставьте 5 ГБ свободного места для распаковки.
+2. Запустите `Titan-0.3.1-win-x64-offline-setup.exe` от обычного пользователя. Установщик работает без интернета и не требует команд в терминале.
+3. Откройте **Титан Offline** в меню «Пуск». Старые ярлыки ведут к прежней версии. Для первого ролика выберите шаблон в «Обзоре», замените текст и нажмите «Экспорт MP4».
+
+В комплект входят Node.js, npm, Python, Codex CLI, FFmpeg, FFprobe, Chromium, Remotion с готовой композицией, HyperFrames, GSAP, русская озвучка Piper и модель Whisper Small. Монтаж, локальная озвучка, распознавание речи и экспорт доступны без сети.
+
+Для облачных ИИ и поиска фотографий нужен интернет. Подключите свою учётную запись агента или ключ API. Claude Code устанавливается отдельно по кнопке в разделе «Агенты», если вы им пользуетесь.
+
+Установщик без цифровой подписи. Запуск на чистой Windows ещё не проверен. Скачивайте EXE по ссылке выше. Автоматические архивы GitHub могут содержать только указатель Git LFS.
+
+**SHA-256** `57e8104e1045509c19b8676e445db564642df233581fa93709df2469e3e669cb`
+
+### Материалы к версии 0.3.0
 
 [Презентация с четырьмя роликами](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-Overview.pptx) · [Документация, текст выступления и видео](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-Documents.zip) · [Демонстрация, 17 секунд](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-Story.mp4)
 
