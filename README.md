@@ -2,6 +2,22 @@
 
 Настольная студия вертикального видео с чатом, медиатекой и монтажом по сценам. Интерфейс работает на React. Electron открывает окно приложения и поднимает локальный сервер Express с SQLite. Remotion показывает и рендерит одну композицию, FFmpeg подготавливает медиа.
 
+## [Выпуск 0.3.0 для Windows 10 и 11 x64](https://github.com/amanzhxn/projectsss-public/releases/tag/v0.3.0)
+
+[Скачать EXE](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-0.3.0-win-x64-online-setup.exe) · [Проверить SHA-256](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/SHA256SUMS-Titan-0.3.0.txt) · [Запуск из папки](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-0.3.0-win-x64.zip)
+
+При первой установке нужен интернет. Установщик автоматически загружает компоненты монтажа, локальную русскую озвучку Piper, Whisper, Codex CLI и Claude Code. Для работы с агентом подключите собственную учётную запись или ключ API. Сборка без цифровой подписи, установка на чистой Windows ещё не проверена.
+
+В «Обзоре» выберите шаблон «Из одной строки» и нажмите «Свой сюжет с ИИ». Добавьте свои фотографии или видео и опишите, что показать. Обычные шаблоны и ручной монтаж доступны без подписки.
+
+[Презентация с четырьмя роликами](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-Overview.pptx) · [Документация, текст выступления и видео](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-Documents.zip) · [Демонстрация, 17 секунд](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.3.0/Titan-Story.mp4)
+
+---
+
+## Архивная версия 0.2.1 Alpha
+
+Файлы основной ветки и инструкции ниже относятся к 0.2.1. Для версии 0.3.0 используйте [файлы выпуска](https://github.com/amanzhxn/projectsss-public/tree/v0.3.0).
+
 ## Windows: установщик
 
 `Titan-0.2.1-win-x64-setup.exe` рассчитан на Windows 10/11 x64. Node.js, npm, FFmpeg и FFprobe отдельно не нужны. [Сборка, проверка и ограничения установщика](desktop/windows/README.md). [Общее ревью и тесты](REVIEW-DEC15.md).
