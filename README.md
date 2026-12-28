@@ -2,6 +2,8 @@
 
 Настольная студия вертикального видео с чатом, медиатекой и монтажом по сценам. Интерфейс работает на React. Electron открывает окно приложения и поднимает локальный сервер Express с SQLite. Remotion показывает и рендерит одну композицию, FFmpeg подготавливает медиа.
 
+**[Скачать презентацию «Титан» (PowerPoint, 7 слайдов, версия 0.3.1)](https://github.com/amanzhxn/projectsss-public/raw/refs/heads/main/docs/Titan-Overview.pptx)**
+
 **[Публичный релиз](https://github.com/amanzhxn/projectsss-public/releases/tag/v0.4.2)**
 
 ## [Скачать Титан 0.4.2 для Windows 10 и 11 x64](https://github.com/amanzhxn/projectsss-public/raw/refs/tags/v0.4.2/Titan-0.4.2-win-x64-setup.exe)
